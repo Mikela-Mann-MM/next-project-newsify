@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #fff;
+    color: #222;
+  }
+  
+  .header {
+    padding: 1rem;
+    .status-bar {
+      font-size: 0.8rem;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0.5rem 0;
+    }
+    .search {
+      width: 100%;
+      padding: 0.75rem;
+      border: none;
+      background: #f0f0f0;
+      border-radius: 0.5rem;
+    }
+  }
+  
+  .category {
+    padding: 0 1rem;
+    .category-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: bold;
+      border-bottom: 1px solid #ccc;
+      padding: 1rem 0 0.5rem;
+      button {
+        background: none;
+        border: none;
+        font-size: 1.2rem;
+      }
+    }
+  
+    .articles {
+      display: none;
+      &.visible {
+        display: block;
+      }
+    }
+  }
+  
+  .article {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+  
+    .thumbnail {
+      width: 50px;
+      height: 50px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 0.5rem;
+    }
+  
+    .text {
+      flex-grow: 1;
+      h3 {
+        margin: 0;
+        font-size: 1rem;
+      }
+      p {
+        margin: 0;
+        font-size: 0.875rem;
+        color: #666;
+      }
+    }
+  
+    .bookmark {
+      color: green;
+    }
+  }
+  
+  .error-message {
+    padding: 1rem;
+    margin: 1rem;
+    background-color: #ffeeee;
+    border: 1px solid #dd0000;
+    color: #990000;
+    border-radius: 0.5rem;
+    text-align: center;
+  }
+  
+  
+  // 🔄 Responsivt design
+  @media (max-width: 600px) {
+    .text h3 {
+      font-size: 0.9rem;
+    }
+    .text p {
+      font-size: 0.75rem;
+    }
+    .thumbnail {
+      width: 40px;
+      height: 40px;
+    }
+  }
+  

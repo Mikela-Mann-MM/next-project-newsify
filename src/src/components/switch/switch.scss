@@ -1,0 +1,70 @@
+// Variabler
+$slider-width: 2.375rem;
+$slider-height: 1.313rem;
+$circle-size: 1.125rem;
+$circle-offset: 0.125rem;
+$transition-time: 0.4s;
+$checked-bg: #797777;
+$focus-shadow: 0 0 1px #797777;
+
+// Dark mode container
+.darkmode {
+  margin-top: 10px;
+  grid-column: 3;
+}
+
+// Switch styling
+.switch {
+  position: relative;
+  display: inline-block;
+  width: $slider-width;
+  height: $slider-height;
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+
+    &:checked + .slider {
+      background-color: $checked-bg;
+
+      &::before {
+        transform: translateX(16px); // juster ved behov
+      }
+    }
+
+    &:focus + .slider {
+      box-shadow: $focus-shadow;
+    }
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--link-color);
+    transition: $transition-time;
+
+    &::before {
+      content: "";
+      position: absolute;
+      height: $circle-size;
+      width: $circle-size;
+      left: $circle-offset;
+      bottom: $circle-offset;
+      background-color: var(--white-color);
+      transition: $transition-time;
+    }
+
+    &.round {
+      border-radius: 100px;
+
+      &::before {
+        border-radius: 100px;
+      }
+    }
+  }
+}
