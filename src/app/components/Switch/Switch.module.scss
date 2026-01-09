@@ -7,13 +7,6 @@ $transition-time: 0.4s;
 $checked-bg: #797777;
 $focus-shadow: 0 0 1px #797777;
 
-// Dark mode container
-.darkmode {
-  margin-top: 10px;
-  grid-column: 3;
-}
-
-// Switch styling
 .switch {
   position: relative;
   display: inline-block;
